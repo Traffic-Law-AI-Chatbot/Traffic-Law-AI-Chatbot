@@ -1,0 +1,62 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 6: Frequently Asked Questions (FAQ) & Public Legal Inquiries
+## Primary Source: Motor Traffic Act (Chapter 203), Police Department Guidelines, Gazette No. 2352/29 (2023)
+
+### FAQ-01: What should I do if a police officer issues me a spot fine?
+- Answer:
+  1. The police officer will take temporary custody of your driving license and hand you a Spot Fine Ticket (Form MTA 67).
+  2. This ticket acts as your temporary driving permit valid for 14 calendar days from the date of issue.
+  3. You must pay the fine amount stated on the ticket at ANY Post Office or Sub-Post Office across Sri Lanka within 14 days. You can also use the online postal payment system where supported.
+  4. Once paid, the Post Office will stamp and hand you the payment receipt.
+  5. Take the stamped receipt to the specific Police Station named on your ticket within the 14 days to collect your driving license.
+
+### FAQ-02: Can a Police Officer seize or retain my Driving License?
+- Answer:
+  Yes. Under Section 215A and Section 123 of the Motor Traffic Act, an authorized police officer has the legal authority to retain a driver's driving license upon detecting a traffic violation:
+  - If a spot fine ticket is issued, the officer retains the license and provides the ticket as a temporary driving permit for 14 days.
+  - If the offense is a court offense (such as drunk driving, reckless driving, or severe speeding), the officer will retain the license and issue a temporary permit specifying the court appearance date.
+  The officer cannot confiscate your license indefinitely without issuing the statutory receipt or permit.
+
+### FAQ-03: What happens if I fail to pay a spot fine within 14 days?
+- Answer:
+  - After 14 days, the temporary driving permit expires. Driving on the road after 14 days with an expired ticket is illegal and treated as driving without a valid driving license (liable to a minimum fine of LKR 25,000).
+  - Between days 15 and 28, a penalty surcharge may apply depending on provincial post office regulations.
+  - After 28 days, the police station will forward the violation to the Magistrate's Court, and a court summons or arrest warrant will be issued. The Magistrate may impose higher court fines or suspend your license.
+
+### FAQ-04: What is the penalty for driving without a helmet in Sri Lanka?
+- Answer:
+  - Under Section 158(2) of the Motor Traffic Act, both the motorcycle rider and pillion passenger must wear an approved protective helmet complying with SLS 517 standards.
+  - Fine: LKR 1,000 spot fine for the rider, and LKR 1,000 spot fine for the passenger.
+  - Sinhala summary: හෙල්මට් නොමැතිව යතුරුපැදි ධාවනය කිරීම හෝ පසුපස ගමන් කිරීම සඳහා රු. 1,000 ක ස්ථානීය දඩයක් (Spot fine) නියම වේ (මෝටර් රථ පනතේ 158(2) වගන්තිය).
+
+### FAQ-05: What is the fine for drunk driving in Sri Lanka?
+- Answer:
+  - Under Section 151(1) of the Motor Traffic Act and Amendment Act No. 8 of 2009, drunk driving is a severe court offense.
+  - Legal limit: 0.06 g/dL blood alcohol concentration.
+  - Fine: Minimum court fine of LKR 25,000 to LKR 30,000.
+  - Additional Penalties: Imprisonment up to 3 to 6 months and mandatory suspension of driving license for at least 12 months.
+  - Sinhala summary: බීමත්ව රිය ධාවනය කිරීම උසාවි මගින් දඬුවම් ලැබිය හැකි බරපතල වරදකි. අවම දඩය රු. 25,000 සිට 30,000 දක්වා වන අතර, මාස 12 ක රියදුරු බලපත්‍ර අත්හිටුවීමක් සහ සිර දඬුවම් නියම විය හැක.
+
+### FAQ-06: What is the fine for using a mobile phone while driving?
+- Answer:
+  - Under Section 152A of the Motor Traffic Act and Gazette No. 1763/26, holding or speaking into a handheld phone while driving is illegal.
+  - Fine: Spot fine of LKR 2,000.
+  - Hands-free kits may be used only if they do not require holding the phone and do not distract the driver. Texting while driving is strictly illegal.
+  - Sinhala summary: රිය ධාවනය කරන අතරතුර ජංගම දුරකථන අතැතිව භාවිත කිරීම සඳහා රු. 2,000 ක ස්ථානීය දඩයක් නියම වේ (152A වගන්තිය).
+
+### FAQ-07: What is the fine for crossing a double solid white line?
+- Answer:
+  - Under Section 148 of the Motor Traffic Act, crossing continuous solid single or double white lines to overtake or turn is prohibited.
+  - Fine: Spot fine of LKR 1,000 to 2,000.
+  - Sinhala summary: මාර්ගයේ ඇති තනි හෝ ද්විත්ව අඛණ්ඩ සුදු ඉරි (Double White Line) කැපීම හෝ තරණය කිරීම මෝටර් රථ පනතේ 148 වගන්තිය යටතේ වරදක් වන අතර රු. 1,000 - 2,000 ක ස්ථානීය දඩයක් අය කෙරේ.
+
+### FAQ-08: What are the speed limits on Sri Lankan roads?
+- Answer:
+  - Urban/Built-up Areas: 50 km/h for cars and bikes; 40 km/h for three-wheelers and heavy vehicles.
+  - Rural/Outside Urban Areas: 70 km/h for cars and bikes; 60 km/h for buses/lorries; 40 km/h for three-wheelers.
+  - Expressways: 100 km/h maximum (40 km/h minimum) for cars; 80 km/h for buses. Three-wheelers and motorcycles are prohibited.
+  - Speeding Fines: Spot fine of LKR 1,000 (up to 20% over limit); LKR 2,000 (20-30%); LKR 3,000 (30-50%); over 50% carries a minimum court fine of LKR 25,000.
+
+### FAQ-09: Can three-wheelers (Tuk Tuks) travel on Expressways?
+- Answer:
+  No. Under expressway operating regulations and Gazette notifications, three-wheelers, motorcycles, bicycles, tractors, and agricultural vehicles are strictly prohibited from entering any expressway in Sri Lanka.

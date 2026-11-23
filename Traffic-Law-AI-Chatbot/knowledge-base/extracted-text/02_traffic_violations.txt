@@ -1,0 +1,97 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 2: Traffic Violations and Offenses
+## Primary Source: Motor Traffic Act (Chapter 203), Act No. 14 of 1951, Amendment Act No. 8 of 2009, Gazette No. 2352/29 (2023)
+
+### Classification of Traffic Offenses in Sri Lanka
+Traffic offenses in Sri Lanka are broadly divided into two legal categories:
+1. Compoundable Offenses (Spot Fine Offenses):
+   - Offenses where an authorized Police Officer can issue a spot fine ticket (traffic ticket) on the spot under Section 215A of the Motor Traffic Act.
+   - The offender can pay the prescribed penalty at any Post Office in Sri Lanka or designated online payment portal within 14 calendar days without attending court.
+   - If paid within 14 days, no criminal conviction is recorded.
+
+2. Non-Compoundable Offenses (Court Offenses):
+   - Offenses of a serious or dangerous nature that CANNOT be settled by spot fines.
+   - The police officer will retain the driver's license, issue a temporary driving permit with a court summons, and file a formal charge sheet before the relevant Magistrate's Court.
+   - The offender must appear in court, where the Magistrate may impose fines, license suspension/cancellation, or prison sentences.
+
+---
+
+### Detailed List of Major Violations
+
+#### VIO-001: Driving Under the Influence of Liquor or Drugs (Drunk Driving)
+- Statutory Reference: Motor Traffic Act Section 151(1) and Section 151(2); Amendment Act No. 8 of 2009.
+- Offense Description: Driving or attempting to drive a motor vehicle on a road while under the influence of intoxicating liquor or any drug that impairs driving ability.
+- Legal Blood Alcohol Concentration (BAC) Limit: In Sri Lanka, the prescribed legal limit is 0.06 g/dL (60 mg of alcohol per 100 ml of blood / breathalyzer test equivalent). Any reading exceeding this threshold constitutes drunk driving.
+- Nature: Non-Compoundable (Court Offense). No spot fine ticket can be issued.
+- Penalty & Fines:
+  - Minimum Court Fine: LKR 25,000 to LKR 30,000.
+  - Imprisonment: Rigorous or simple imprisonment up to 3 to 6 months.
+  - License Suspension: Mandatory suspension of driving license for a period of not less than 12 months up to 24 months for first offense; cancellation of license for repeated offenses.
+  - If injury or death is caused while driving under the influence: Non-bailable arrest under Section 151 and Sri Lanka Penal Code Section 298/329; imprisonment up to 10 to 20 years.
+
+#### VIO-002: Driving Without a Valid Driving License
+- Statutory Reference: Motor Traffic Act Section 123(1) and Section 123(2); Amendment Act No. 8 of 2009.
+- Offense Description: Driving a vehicle on a public road without holding a valid driving license issued by the Department of Motor Traffic (DMT), or driving a class of vehicle for which the license does not endorse (e.g. driving a heavy bus or car with only a motorcycle license).
+- Nature: Non-Compoundable Court Offense.
+- Penalty & Fines:
+  - Minimum Court Fine: LKR 25,000 to LKR 30,000.
+  - Imprisonment: Up to 6 months imprisonment in default of fine or for repeat offenders.
+
+#### VIO-003: Driving Without Carrying the Driving License (Failure to Produce)
+- Statutory Reference: Motor Traffic Act Section 123(3).
+- Offense Description: The driver holds a valid driving license, but fails to have it in their immediate physical possession or produce it upon lawful demand by a police officer in uniform.
+- Nature: Compoundable Spot Fine Offense.
+- Penalty: Spot fine of LKR 1,000 payable within 14 days.
+
+#### VIO-004: Reckless, Negligent, or Dangerous Driving
+- Statutory Reference: Motor Traffic Act Section 151(1B) and Section 151(3).
+- Offense Description: Driving a vehicle at a speed or in a manner that is dangerous to the public, having regard to all circumstances including the road condition, weather, and traffic volume.
+- Nature: Non-Compoundable Court Offense.
+- Penalty & Fines:
+  - First Offense: Court fine of LKR 10,000 to LKR 25,000 and/or imprisonment up to 6 months.
+  - Second / Repeated Offense: Minimum court fine of LKR 25,000 up to LKR 50,000, and license suspension for minimum 6 months.
+
+#### VIO-005: Exceeding Prescribed Speed Limit (Speeding)
+- Statutory Reference: Motor Traffic Act Section 140, Section 141; Gazette No. 2352/29 (2023).
+- Offense Description: Driving in excess of maximum permissible speed limits (50 km/h in urban areas, 70 km/h in rural areas, 100 km/h on expressways).
+- Penalty Tier:
+  - Tier 1 (1 km/h to 20% over limit): Spot fine of LKR 1,000.
+  - Tier 2 (20% to 30% over limit): Spot fine of LKR 2,000.
+  - Tier 3 (30% to 50% over limit): Spot fine of LKR 3,000.
+  - Tier 4 (Excess over 50% above limit): Non-compoundable court offense; Minimum court fine LKR 25,000, possible license suspension.
+
+#### VIO-006: Driving Without Valid Third-Party Insurance Certificate
+- Statutory Reference: Motor Traffic Act Section 99, Section 100.
+- Offense Description: Operating or permitting any person to operate a motor vehicle on a public road without a valid third-party risk insurance policy in force.
+- Nature: Court Offense.
+- Penalty & Fines: Court fine of LKR 5,000 to LKR 25,000 and/or imprisonment up to 6 months; disqualification from holding a driving license.
+
+#### VIO-007: Driving Without Valid Revenue License
+- Statutory Reference: Motor Traffic Act Section 21, Section 25.
+- Offense Description: Using a motor vehicle without a valid, unexpired revenue license displayed on the vehicle.
+- Nature: Spot Fine Offense / Court prosecution for prolonged default.
+- Penalty: Spot fine of LKR 1,000 to LKR 2,000, plus payment of overdue license fees and late renewal surcharge (penalty of 10% to 20% by Provincial Revenue Department).
+
+#### VIO-008: Disobeying Traffic Light Signals (Red Light Violation)
+- Statutory Reference: Motor Traffic Act Section 160; Gazette No. 2352/29.
+- Offense Description: Entering an intersection or road section when the traffic light shows RED or AMBER without safe stopping opportunity.
+- Nature: Spot Fine Offense.
+- Penalty: Spot fine of LKR 1,000 to LKR 2,000.
+
+#### VIO-009: Crossing Double Continuous White Line or Single Continuous White Line
+- Statutory Reference: Motor Traffic Act Section 148; Gazette No. 1940/21.
+- Offense Description: Crossing, straddling, or overtaking over continuous solid white lines marked on road surfaces.
+- Nature: Spot Fine Offense.
+- Penalty: Spot fine of LKR 1,000 to LKR 2,000.
+
+#### VIO-010: Failure to Comply with Directions of a Police Officer
+- Statutory Reference: Motor Traffic Act Section 161.
+- Offense Description: Disobeying oral commands, hand signals, or stop directives given by a police officer in uniform engaged in traffic control.
+- Nature: Spot Fine Offense / Court prosecution if willful defiance.
+- Penalty: Spot fine of LKR 1,000 to LKR 2,000.
+
+#### VIO-011: Permitting an Unlicensed Person to Drive
+- Statutory Reference: Motor Traffic Act Section 124.
+- Offense Description: Vehicle owner or custodian willfully allowing or permitting a person without a valid driving license to drive the vehicle.
+- Nature: Court Offense.
+- Penalty: Minimum fine of LKR 25,000 imposed on the vehicle owner.

@@ -1,0 +1,81 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 4: Road Signs, Signals, and Road Surface Markings
+## Primary Source: Motor Traffic (Road Signs and Signals) Regulations, Gazette Extraordinary No. 1940/21 (2015), Motor Traffic Act Section 160
+
+### Categories of Road Signs in Sri Lanka
+Under Sri Lankan traffic law and Gazette Extraordinary No. 1940/21, road traffic signs conform to the Vienna Convention standards and are divided into 4 primary classes:
+
+1. Danger Warning Signs:
+   - Shape & Appearance: Triangular shape with an apex pointing UPWARD, featuring a thick red outer border, white (or yellow) background, and black symbols.
+   - Purpose: To alert road users to impending hazards or dangerous road conditions ahead.
+   - Key Signs:
+     - Sharp Left Curve / Sharp Right Curve: Warns of severe road bends ahead. Drivers must decelerate.
+     - Double Curve (First to Right or Left): Multiple consecutive bends.
+     - Road Narrows on Both Sides / Road Narrows on Left or Right: Carriageway width is reducing.
+     - Steep Hill Downward (Descent) / Steep Hill Upward (Ascent): Gradient warning; select lower gear.
+     - Pedestrian Crossing Ahead: Warns that a designated zebra crossing is approaching; drivers must slow down and prepare to yield.
+     - School Zone / Children Crossing: Hazard warning near schools; maximum speed limit usually 30 km/h.
+     - Level Crossing with Gates Ahead: Railway crossing protected by barrier gates.
+     - Level Crossing without Gates Ahead: Uncontrolled railway crossing; extreme caution required.
+     - Roundabout Ahead: Approaching a traffic circular junction.
+     - Slippery Road: Road surface has reduced traction, especially when wet.
+
+2. Regulatory Signs - Prohibitory Signs:
+   - Shape & Appearance: Circular signs with a red outer border, white background, and black symbol, often with a diagonal red slash.
+   - Purpose: Impose restrictions or strict prohibitions that MUST be obeyed. Disobeying these signs is a direct offense under Section 160.
+   - Key Signs:
+     - No Entry: Red circular disc with a horizontal white bar across the center. Total ban on all vehicles entering.
+     - Road Closed / Closed to All Vehicles: Red circular ring with white interior.
+     - No Right Turn / No Left Turn / No U-Turn: Red ring with diagonal slash across the respective directional arrow.
+     - No Overtaking: White circle with red border showing two cars side-by-side (one red, one black). Banning overtaking of all four-wheeled motor vehicles.
+     - Speed Limit Signs (e.g. 50, 70, 40, 30): Red circle enclosing maximum permissible speed in km/h.
+     - No Parking (Blue disc, red border, single diagonal red stripe): Vehicles may halt momentarily for picking up/setting down passengers, but cannot park.
+     - No Stopping / Clearway (Blue disc, red border, two intersecting diagonal red stripes 'X'): Vehicles must not stop or park for ANY reason.
+     - Maximum Gross Weight / Axle Weight Limit: Restricts heavy vehicles exceeding stated tonnage.
+
+3. Regulatory Signs - Mandatory Signs:
+   - Shape & Appearance: Circular signs with a solid BLUE background and WHITE symbols or directional arrows.
+   - Purpose: Instruct drivers on specific actions they MUST perform.
+   - Key Signs:
+     - Turn Left Ahead / Turn Right Ahead: Vehicles must follow the arrow direction only.
+     - Keep Left / Keep Right: Vehicle must pass on the side indicated by the diagonal downward arrow.
+     - Roundabout (Mandatory): Blue circle with three circular chasing white arrows.
+     - Minimum Speed Limit: Blue circle with white numerals indicating minimum allowed speed (e.g. 40 km/h on expressways).
+
+4. Informative and Direction Signs:
+   - Shape & Appearance: Rectangular or square signs with green, blue, or brown backgrounds.
+   - Purpose: Provide guidance, destination directions, public amenities, and route navigation.
+   - Green Background: Primary national highways (A-grade and B-grade routes) and Expressways.
+   - Blue Background: Services and public amenities (Hospital, First Aid Post, Breakdown Service, Parking Area, Bus Halt).
+
+---
+
+### Road Surface Markings and Legal Significance
+
+1. Pedestrian Crossing (Zebra Crossing):
+   - Marked with alternating broad white longitudinal stripes across the roadway.
+   - Legal Duty of Driver: Under Section 158 of the Motor Traffic Act, a pedestrian stepping onto a pedestrian crossing has absolute right of way. Drivers MUST stop and yield.
+   - Overtaking on or within 100 meters of a pedestrian crossing is strictly prohibited.
+   - Parking or stopping within 10 meters on either approach to a pedestrian crossing is a punishable offense.
+
+2. Continuous Single White Line (Solid Center Line):
+   - Indicates that driving along the right of the line is prohibited.
+   - Vehicles MUST NOT cross or straddle this line to overtake or turn, unless avoiding an immovable obstruction. Spot fine: LKR 1,000 to 2,000.
+
+3. Double Continuous White Lines:
+   - Indicates severe danger where visibility is restricted on both sides of the road (e.g. crest of hill or sharp curve).
+   - Vehicles traveling in either direction are strictly forbidden to cross or straddle the double lines at any time.
+
+4. Combination Line (One Continuous, One Broken Line):
+   - The rule depends on the line closest to the vehicle:
+     - If the line closest to you is BROKEN: You may cross to overtake when safe.
+     - If the line closest to you is SOLID: You MUST NOT cross to overtake.
+
+5. Yellow Box Junction (Criss-Cross Yellow Lines):
+   - Marked with criss-cross yellow lines within an intersection.
+   - Rule: Drivers MUST NOT enter the yellow box junction unless their exit road or lane is clear so that they can pass completely through the junction without stopping.
+   - Exception: A driver wishing to turn right may enter the box and wait if prevented from turning only by oncoming traffic or right-turning vehicles.
+
+6. Edge Lines (Continuous Yellow or White Line along Road Shoulder):
+   - Single Continuous Yellow Line: Parking prohibited during designated hours.
+   - Double Continuous Yellow Lines: Parking and stopping strictly prohibited at all times.

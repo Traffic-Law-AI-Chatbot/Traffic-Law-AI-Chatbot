@@ -1,0 +1,66 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 5: Driving Regulations, Vehicle Licensing, and Administrative Compliance
+## Primary Source: Motor Traffic Act (Chapter 203), Regulations of Department of Motor Traffic (DMT), Ministry of Transport
+
+### Driving License Categories in Sri Lanka
+Under the Motor Traffic Act regulations and DMT classification:
+1. Category A1 - Light Motorcycles:
+   - Engine capacity not exceeding 100 cc. Minimum age: 18 years.
+2. Category A - Motorcycles:
+   - Engine capacity exceeding 100 cc. Minimum age: 18 years.
+3. Category B1 - Motor Tricycle (Three-wheelers / Tuk Tuks):
+   - Motor tricycles or three-wheeled passenger/cargo vehicles. Minimum age: 18 years (21 years for commercial passenger transport three-wheelers).
+4. Category B - Dual-Purpose Vehicles & Motor Cars:
+   - Motor cars, dual-purpose vans, light trucks whose tare weight does not exceed 2,500 kg and maximum passenger seating capacity does not exceed 9 (including driver). Minimum age: 18 years.
+5. Category C1 - Light Motor Lorry:
+   - Motor lorries and goods vehicles with gross vehicle weight (GVW) between 3,500 kg and 17,000 kg. Minimum age: 21 years.
+6. Category C - Heavy Motor Lorry:
+   - Motor lorries with GVW exceeding 17,000 kg. Minimum age: 21 years.
+7. Category D1 - Light Motor Coach (Mini Bus):
+   - Passenger coaches with seating capacity between 10 and 33 passengers (including driver). Minimum age: 21 years.
+8. Category D - Heavy Motor Coach (Large Bus):
+   - Passenger coaches with seating capacity exceeding 33 passengers. Minimum age: 21 years.
+9. Category G1, G, J - Land Vehicles & Agricultural Machinery:
+   - Two-wheel tractors, four-wheel agricultural tractors, and specialized earth-moving machinery.
+
+---
+
+### Learner Driving Permit Regulations (Section 135)
+1. Eligibility:
+   - Issued to applicants after passing the written theory examination conducted by the DMT. Valid for 6 months (can be extended).
+2. Mandatory Conditions:
+   - Display of 'L' Plates: The vehicle driven by a learner permit holder must clearly display two 'L' plates (red letter 'L' on a white background) - one mounted in front and one mounted at the rear of the vehicle.
+   - Qualified Instructor Requirement: A learner driver (except when riding a solo motorcycle) MUST be accompanied at all times by a licensed driving instructor from an accredited driving school or a person who has held a full, valid Sri Lankan driving license for the same vehicle class for at least 3 years.
+   - Prohibition on Carrying Passengers: A learner driver must not carry any unauthorized passengers in the vehicle other than the instructor/licensed supervisor.
+   - Motorcyclists with Learner Permit: Must not carry any pillion passenger under any circumstances.
+3. Violations: Driving without 'L' plates or unaccompanied by an instructor is a spot fine offense of LKR 1,000 under Section 135.
+
+---
+
+### Annual Revenue License and Mandatory Documentation
+Every motor vehicle operating on Sri Lankan roads must have three active legal documents:
+1. Annual Revenue License:
+   - Issued annually by the Provincial Department of Motor Traffic upon paying the prescribed road tax.
+   - Must be affixed to the vehicle (on the lower left of the windscreen for four-wheeled vehicles, or displayed in a protective holder for motorcycles).
+   - Renewal Requirements:
+     a) Valid Certificate of Insurance (Cover Note or Policy).
+     b) Vehicle Emission Certificate (VET) issued by an authorized testing center (DriveGreen or CleanCo).
+     c) Certificate of Fitness (CRF) - mandatory for commercial, public, and heavy goods vehicles (buses, lorries, three-wheelers).
+   - Penalty for Expired Revenue License: Spot fine of LKR 1,000 to 2,000, plus an accumulating late fee penalty of 10% to 20% charged by the Provincial Revenue Department.
+
+2. Third-Party Risk Insurance (Section 99):
+   - Motorists must possess an active third-party liability insurance policy covering legal liability for death or bodily harm to third parties arising from vehicle use.
+   - Driving without third-party insurance is a non-compoundable offense with fines up to LKR 25,000.
+
+3. Certificate of Registration (CR Book / Vehicle Ownership Book):
+   - Proof of vehicle legal ownership issued by DMT Werahera/Narahenpita. Must be produced when requested for verification.
+
+---
+
+### Legal Duties of a Driver Following an Accident (Section 161)
+Under Section 161 of the Motor Traffic Act, when an accident occurs on any public road:
+1. Immediate Duty to Stop: The driver of every vehicle involved must stop immediately at the scene. Failing to stop (Hit and Run) is a serious criminal offense.
+2. Medical Assistance: The driver must take all immediate reasonable steps to secure medical attention or hospital transport for any injured persons.
+3. Police Notification:
+   - If any person is injured, killed, or significant property damage is caused, the driver must report the accident in person to the officer-in-charge of the nearest police station as soon as reasonably possible, and in any event within 24 hours of the occurrence.
+4. Disclosure of Particulars: The driver must provide their name, address, driving license number, vehicle registration number, and insurance company name to any police officer or person having reasonable grounds to inquire.

@@ -1,0 +1,72 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 1: General Traffic Rules and Road Discipline
+## Primary Source: Motor Traffic Act (Chapter 203), Act No. 14 of 1951 and Amendments; Gazette No. 2352/29 (2023)
+
+### Section 148: General Road Rules and Lane Discipline
+1. Keeping to the Left:
+   - Every motor vehicle on any highway or road in Sri Lanka must be driven on the left or near side of the road, except when overtaking another vehicle proceeding in the same direction.
+   - Vehicles moving slower than the normal flow of traffic must remain in the outermost left lane.
+
+2. Lane Discipline on Multi-Lane Roads:
+   - Drivers must maintain their designated lane and not weave abruptly between lanes.
+   - Turning from a lane must be preceded by appropriate turn signals given at least 30 meters prior to initiating the lane change or turn.
+   - Continuous white line (single or double): Drivers MUST NOT cross or straddle a continuous white line marked on the road surface to overtake or change lanes. Crossing a solid white line is a punishable offense under Section 148 and subject to a spot fine of LKR 1,000 to 2,000.
+   - Broken white line: Drivers may cross when safe to overtake or turn.
+
+3. Overtaking Regulations:
+   - Overtaking must always be done on the RIGHT side of the vehicle being overtaken.
+   - Overtaking from the LEFT (undertaking) is strictly prohibited except in two specific circumstances:
+     a) When the vehicle in front has signaled intention to turn right and has moved to the center of the road.
+     b) In heavy slow-moving traffic on multi-lane urban roads where lanes are moving at different speeds.
+   - Overtaking is strictly prohibited:
+     - At or within 100 meters of a pedestrian crossing.
+     - On pedestrian crossings.
+     - At road intersections and junctions.
+     - On blind curves, bends, and crests of hills where vision is obstructed.
+     - Where a solid white continuous line is marked.
+     - In school zones or hospital zones where prohibited by signs.
+   - Reckless overtaking from the left is classified as a severe offense liable to court fine up to LKR 25,000.
+
+4. Right of Way at Intersections and Roundabouts:
+   - Roundabouts: Vehicles already circulating inside the roundabout have the right of way. Entering vehicles must yield and give way to traffic coming from their immediate right inside the roundabout.
+   - Uncontrolled Intersections: Where there are no signs or traffic signals, drivers must yield to vehicles approaching from the right.
+   - Minor to Major Roads: Traffic entering a major main road from a minor road, lane, byway, or private driveway must stop or yield and give right of way to all traffic on the main road.
+   - Emergency Vehicles: Every driver must immediately pull over to the left side and stop or give unobstructed passage to police vehicles, fire engines, and ambulances sounding an audible siren or displaying flashing emergency lights.
+
+5. Speed Limits in Sri Lanka (Motor Traffic Act Section 140 & Gazette Regulations):
+   - Built-up / Urban Areas:
+     - Light Motor Vehicles (Motor cars, dual-purpose vehicles, vans): Maximum 50 km/h.
+     - Motorcycles: Maximum 50 km/h.
+     - Three-wheelers (Motor tricycles): Maximum 40 km/h.
+     - Heavy vehicles (Buses, lorries, trucks): Maximum 40 km/h.
+   - Rural / Non-built-up Roads (Outside urban areas):
+     - Light Motor Vehicles (Cars, vans): Maximum 70 km/h.
+     - Motorcycles: Maximum 70 km/h.
+     - Three-wheelers: Maximum 40 km/h.
+     - Heavy Motor Vehicles (Buses, trucks, prime movers): Maximum 60 km/h.
+   - Expressways (Southern Expressway, E01, E02, E03, E04):
+     - Passenger cars and dual-purpose vehicles: Maximum 100 km/h, Minimum speed 40 km/h.
+     - Passenger buses (expressway permits): Maximum 80 km/h.
+     - Strictly Prohibited on Expressways: Motorcycles, three-wheelers, tractors, bicycles, animal-drawn carts, and pedestrians are banned from entering all expressways in Sri Lanka.
+   - School Zones, Hospital Zones, Special Safety Zones:
+     - All vehicles: Maximum 30 km/h or as indicated on mandatory speed limit signs.
+
+6. Mobile Phone and Electronic Device Usage (Section 152A & Gazette No. 1763/26):
+   - No person shall drive a motor vehicle on a road while holding, using, or speaking into a handheld mobile telephone or any other handheld electronic communication device.
+   - The use of hands-free devices is permitted only if it does not require holding the device in the driver's hand and does not impair full control of the vehicle. However, texting or browsing while driving is strictly prohibited under any condition.
+   - Fine: Spot fine of LKR 2,000 (First offense); repeated offenses may result in court prosecution.
+
+7. Seat Belt Regulations (Section 157A & Gazette No. 1763/26):
+   - The driver of any motor vehicle (car, van, dual purpose, cab) and the front-seat passenger must wear an approved safety belt securely fastened at all times while the vehicle is in motion on any public road.
+   - Failure to wear seat belt is a spot fine offense: LKR 1,000.
+
+8. Protective Helmets for Motorcyclists (Section 158(2) & Gazette Regulations):
+   - Both the rider (driver) and pillion passenger of a motorcycle must wear an approved protective helmet securely strapped under the chin.
+   - The helmet must conform to Sri Lanka Standards (SLS) specification (SLS 517).
+   - Wearing a tinted or tinted-visor full-face helmet that completely conceals the facial identity of the rider may violate emergency/security regulations under police directives.
+   - Failure to wear a protective helmet: Spot fine of LKR 1,000 for rider, and LKR 1,000 for pillion passenger.
+
+9. Railway Crossings (Section 148 & Amendment Act No. 8 of 2009):
+   - Drivers must stop before entering any railway level crossing when warning bells, sirens, flashing red lights, or barriers are active.
+   - At uncontrolled railway level crossings, drivers must come to a complete stop, look in both directions, and listen for approaching trains before crossing.
+   - Driving through a railway crossing when signals or barriers are closed is a non-compoundable severe court offense with minimum fine of LKR 25,000.

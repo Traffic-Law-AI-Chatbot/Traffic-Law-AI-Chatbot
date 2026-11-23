@@ -1,0 +1,81 @@
+# SRI LANKA TRAFFIC LAW KNOWLEDGE BASE
+## Category 3: Fines, Penalties, and Spot Fine Payment Procedures
+## Primary Source: Motor Traffic Act (Chapter 203), Section 215A, Gazette No. 2352/29 (2023), Act No. 8 of 2009
+
+### Spot Fine Payment Timeline and Procedure
+When an authorized Police Officer detects a compoundable traffic offense, a Spot Fine Ticket (Form MTA 67) is issued:
+1. Days 1 to 14 (Standard Payment Period):
+   - The driver has 14 calendar days from the date of the offense to pay the fine at ANY Post Office, Sub-Post Office across Sri Lanka, or via the official Sri Lanka Post electronic payment system.
+   - The police officer retains the driver's driving license and gives the pink/white copy of the spot fine ticket, which serves as a temporary driving permit valid for 14 days.
+   - Upon paying the fine at the post office, the post office stamps and issues an official receipt.
+   - The driver presents the payment receipt at the respective police station stated on the ticket within 14 days to collect their retained driving license.
+
+2. Days 15 to 28 (Surcharge / Grace Period):
+   - If the fine is not paid within the initial 14 days, the temporary driving permit expires.
+   - A surcharge or double fine may apply, or the driver becomes liable for immediate court summons. Driving with an expired temporary permit is treated as driving without a valid license.
+
+3. After 28 Days (Court Prosecution):
+   - If the spot fine remains unpaid after 28 days, the police station files a formal case before the Magistrate's Court.
+   - The court will issue a summons / warrant against the registered driver. In court, the Magistrate may impose significantly higher fines (up to LKR 10,000 to 25,000), court costs, or order temporary suspension of the driving license.
+
+---
+
+### The 7 Major Offenses Liable to Minimum LKR 25,000 Court Fine
+Introduced under the Motor Traffic (Amendment) Act No. 8 of 2009 and cabinet decisions, the following 7 critical traffic offenses carry a minimum statutory court fine of LKR 25,000 (up to LKR 30,000 or more) and cannot be settled by spot fines:
+1. Driving under the influence of intoxicating liquor or drugs (Drunk Driving - Section 151).
+2. Driving without holding a valid driving license (Section 123).
+3. Driving into a railway crossing when signals, bells, or gate barriers are active (Section 148).
+4. Overtaking recklessly from the left-hand side (Section 148).
+5. Driving a motor vehicle without a valid third-party risk insurance policy (Section 99).
+6. Exceeding prescribed speed limits by more than 50% (High Speeding - Section 140).
+7. Employing, allowing, or permitting an unlicensed person to drive a motor vehicle (Section 124).
+
+---
+
+### Comprehensive Schedule of Spot Fines (Gazette No. 2352/29 & Section 215A)
+
+| Offense Code | Description of Offense | Motor Traffic Act Section | Spot Fine Amount (LKR) |
+|---|---|---|---|
+| SPF-01 | Failure to carry or produce driving license on demand | Section 123(3) | LKR 1,000 |
+| SPF-02 | Failure to wear an approved protective helmet (Rider) | Section 158(2) | LKR 1,000 |
+| SPF-03 | Failure to wear an approved protective helmet (Pillion passenger) | Section 158(2) | LKR 1,000 |
+| SPF-04 | Failure of driver to wear safety seat belt | Section 157A | LKR 1,000 |
+| SPF-05 | Failure of front passenger to wear safety seat belt | Section 157A | LKR 1,000 |
+| SPF-06 | Holding or using a handheld mobile phone while driving | Section 152A | LKR 2,000 |
+| SPF-07 | Disobeying road rules / Lane indiscipline | Section 148 | LKR 1,000 |
+| SPF-08 | Crossing or straddling continuous single or double white line | Section 148 | LKR 1,000 - 2,000 |
+| SPF-09 | Disobeying traffic light signals (Red / Amber light violation) | Section 160 | LKR 1,000 - 2,000 |
+| SPF-10 | Disobeying regulatory traffic signs (No Entry, One Way, No Turn) | Section 160 | LKR 1,000 |
+| SPF-11 | Failure to comply with directions or signals of a police officer | Section 161 | LKR 1,000 |
+| SPF-12 | Exceeding speed limit by up to 20% | Section 140 | LKR 1,000 |
+| SPF-13 | Exceeding speed limit between 20% and 30% | Section 140 | LKR 2,000 |
+| SPF-14 | Exceeding speed limit between 30% and 50% | Section 140 | LKR 3,000 |
+| SPF-15 | Driving without a valid revenue license displayed | Section 21 | LKR 1,000 |
+| SPF-16 | Driving an unregistered motor vehicle | Section 2 | LKR 1,000 |
+| SPF-17 | Defective or non-functioning headlamps, tail lamps, or brake lights | Section 19 | LKR 1,000 |
+| SPF-18 | Defective braking system or steering mechanism | Section 19 | LKR 1,000 - 2,000 |
+| SPF-19 | Ineffective silencer / excessive exhaust noise or altered silencer | Section 19 | LKR 1,000 |
+| SPF-20 | Excessive emission of black smoke or noxious gases (Vehicle Emission) | Section 19 | LKR 1,000 |
+| SPF-21 | Use of multi-toned horn or unauthorized siren | Section 19 | LKR 1,000 |
+| SPF-22 | Failure to display number plates properly or obscure number plate | Section 38 | LKR 1,000 |
+| SPF-23 | Unlawful parking causing obstruction on a highway | Section 166 | LKR 1,000 |
+| SPF-24 | Parking within 10 meters of a road junction or bus halt | Section 166 | LKR 1,000 |
+| SPF-25 | Halting or parking on a pedestrian crossing or within 10m of it | Section 166 | LKR 1,000 |
+| SPF-26 | Violation of learner permit rules (Driving without instructor or 'L' plates) | Section 135 | LKR 1,000 |
+| SPF-27 | Overcrowding or carrying excess passengers in a public omnibus or vehicle | Section 178 | LKR 1,000 |
+| SPF-28 | Carrying passengers on the footboard of an omnibus | Section 178 | LKR 1,000 |
+| SPF-29 | Driving on the footpath or road sidewalk | Section 148 | LKR 1,000 |
+| SPF-30 | Failure to stop after an accident or report to police | Section 161 | Court Offense |
+| SPF-31 | Reversing a vehicle for an unnecessary distance | Section 150 | LKR 1,000 |
+| SPF-32 | Failure to give right of way to an emergency ambulance or fire vehicle | Section 148 | LKR 1,000 - 2,000 |
+| SPF-33 | Carrying projecting or hazardous goods without red warning flag/light | Section 154 | LKR 1,000 |
+
+---
+
+### Demerit Points System (Motor Traffic Regulations)
+- Sri Lanka operates a driver demerit point system linked to the national driving license database.
+- Points are assigned according to offense severity:
+  - Minor spot fine offenses: 1 to 2 demerit points.
+  - Moderate offenses (Speeding 20-30%, red light, lane indiscipline): 2 to 3 demerit points.
+  - Severe offenses (Reckless driving, speeding >30%, dangerous overtaking): 4 to 6 demerit points.
+- If a driver accumulates 24 demerit points within a 24-month period, the driving license is automatically suspended for a minimum of 12 months.
