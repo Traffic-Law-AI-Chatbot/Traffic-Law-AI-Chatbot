@@ -164,66 +164,115 @@ class TrafficLawRAGEngine:
             return True
         return False
 
+
     def expand_query(self, query: str) -> str:
         """Expand Singlish / colloquial terms to formal legal concepts."""
         expanded = [query]
         query_lower = query.lower()
+
+     # Detect driving without a valid licence
+        no_license_words = [
+            "nathuwa", "nathiwa", "nathi", "without", "no license", "no licence"
+        ]
+
+        driving_words = ["drive", "driving", "vehicle"]
+
+        has_no_license = any(word in query_lower for word in no_license_words)
+        has_driving = any(word in query_lower for word in driving_words)
+
+        if has_no_license and has_driving:
+            expanded.append(
+                "driving without a valid driving license "
+                "without license unlicensed Section 123"
+            )
+
+     # Expand other specific Singlish terms
         for key, targets in SINGLISH_KEYWORDS_MAP.items():
-            if key in query_lower:
+            if key != "license" and key in query_lower:
                 expanded.extend(targets)
+
         return " ".join(expanded)
 
+
+
     def retrieve(self, query: str, top_k: int = 4) -> List[Dict[str, Any]]:
-        """Retrieve relevant legal chunks using vector search and catalog matching."""
+        """Retrieve relevant legal chunks using catalog matching and ChromaDB."""
         results = []
         expanded = self.expand_query(query)
 
-        # 1. Structured Catalog Exact/Keyword Matching
-        catalog_matches = self._match_catalog(query)
-        results.extend(catalog_matches)
+     # 1. Structured Catalog Matching
+        catalog_matches = self._match_catalog(expanded)
 
-        # 2. ChromaDB Semantic Vector Search
+        for item in catalog_matches:
+            if item.get("score", 0) >= 20:
+                results.append(item)
+
+     # 2. ChromaDB Semantic Search
         if self.collection is not None:
             try:
                 chroma_res = self.collection.query(
-                    query_texts=[expanded],
+                    query_texts=[query],
                     n_results=top_k
                 )
+
                 if chroma_res and chroma_res.get("documents"):
                     docs = chroma_res["documents"][0]
-                    metas = chroma_res["metadatas"][0] if chroma_res.get("metadatas") else []
-                    distances = chroma_res["distances"][0] if chroma_res.get("distances") else []
-                    ids = chroma_res["ids"][0] if chroma_res.get("ids") else []
+                    metas = chroma_res["metadatas"][0]
+                    distances = chroma_res["distances"][0]
+                    ids = chroma_res["ids"][0]
 
-                    for doc_id, text, meta, dist in zip(ids, docs, metas, distances):
-                        # Avoid duplicates
-                        if not any(r["chunk_id"] == doc_id for r in results):
-                            results.append({
-                                "chunk_id": doc_id,
-                                "text": text,
-                                "category": meta.get("category", "General"),
-                                "section": meta.get("section", "N/A"),
-                                "act": meta.get("act", "Motor Traffic Act"),
-                                "gazette": meta.get("gazette", "Gazette No. 2352/29"),
-                                "title": meta.get("title", "Traffic Regulation"),
-                                "fine_range": meta.get("fine_range", "N/A"),
-                                "source": meta.get("source", "knowledge_base"),
-                                "distance": dist,
-                                "verified": True
-                            })
+                    for doc_id, text, meta, dist in zip(
+                        ids, docs, metas, distances
+                    ):
+                        meta = meta or {}
+
+                        new_item = {
+                            "chunk_id": doc_id,
+                            "text": text,
+                            "category": meta.get("category", "General"),
+                            "section": meta.get("section", "N/A"),
+                            "act": meta.get("act", "Motor Traffic Act"),
+                            "gazette": meta.get("gazette", "N/A"),
+                            "title": meta.get("title", "Traffic Regulation"),
+                            "fine_range": meta.get("fine_range", "N/A"),
+                            "source": meta.get("source", "knowledge_base"),
+                            "distance": dist,
+                            "verified": meta.get("verified", False)
+                        }
+
+                     # Avoid same legal issue appearing twice
+                        is_duplicate = any(
+                            (
+                                item.get("section", "").strip().lower()
+                                == new_item["section"].strip().lower()
+                                and item.get("title", "").strip().lower()
+                                == new_item["title"].strip().lower()
+                            )
+                            or item.get("chunk_id") == doc_id
+                            for item in results
+                        )
+
+                        if not is_duplicate:
+                            results.append(new_item)
+
             except Exception as e:
                 logger.error(f"ChromaDB retrieval error: {e}")
 
-        # Limit to top_k + catalog matches
         return results[:top_k + 2]
+
 
     def _match_catalog(self, query: str) -> List[Dict[str, Any]]:
         """Find matching items from structured catalog based on keywords."""
         matches = []
         query_lower = query.lower()
-        
+
         # Stop words to ignore during generic token matching
-        stop_words = {"what", "is", "the", "for", "and", "or", "to", "in", "on", "at", "a", "an", "of", "how", "much", "can", "if", "fine", "penalty", "dada", "driving", "without", "giyoth"}
+        stop_words = {
+           "what", "is", "the", "for", "and", "or", "to",
+           "in", "on", "at", "a", "an", "of", "how",
+           "much", "can", "if", "fine", "penalty", "dada",
+           "giyoth"
+        }
         raw_words = set(re.findall(r'[a-zA-Z0-9\u0d80-\u0dff]+', query_lower))
         meaningful_words = raw_words - stop_words
 
