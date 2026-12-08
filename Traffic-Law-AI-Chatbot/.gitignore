@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+knowledge-base/chroma_db/
+knowledge-base/chroma_db_backup_*/
+knowledge-base/processed-data/indexed_manifest.json
+
+*.bak
+.venv/
+venv/

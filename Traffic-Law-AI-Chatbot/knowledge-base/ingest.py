@@ -56,11 +56,11 @@ def create_chunks_from_extracted(extracted_docs: List[Dict[str, Any]]) -> List[D
     for doc in extracted_docs:
         filename = doc["filename"]
         content = doc["content"]
-        
+
         # Split by markdown headers
         sections = content.split("### ")
         header_context = sections[0] if len(sections) > 0 else ""
-        
+
         # Determine category from header or filename
         category = "General"
         if "traffic_rules" in filename:
@@ -110,7 +110,7 @@ def create_chunks_from_extracted(extracted_docs: List[Dict[str, Any]]) -> List[D
 def build_all_chunks() -> List[Dict[str, Any]]:
     """Combine catalog items and extracted text chunks."""
     all_chunks = []
-    
+
     # 1. Add catalog items (high-priority verified structured data)
     catalog = load_catalog()
     for item in catalog:
@@ -140,12 +140,46 @@ def build_all_chunks() -> List[Dict[str, Any]]:
             "verified": item.get("verified", True)
         })
 
-    # 2. Add text chunks
+
+    # 2. Add text chunks, excluding duplicates already covered by catalog
     extracted = load_extracted_texts()
     text_chunks = create_chunks_from_extracted(extracted)
-    all_chunks.extend(text_chunks)
 
+    catalog_ids = {item.get("id") for item in catalog}
+
+    duplicate_mapping = {
+        "VIO-002": "LAW-006",
+        "VIO-003": "LAW-007",
+        "VIO-007": "LAW-013"
+    }
+
+    filtered_text_chunks = []
+
+    for chunk in text_chunks:
+        title = chunk.get("title", "").strip()
+
+        duplicate_catalog_id = next(
+            (
+                law_id
+                for vio_id, law_id in duplicate_mapping.items()
+                if title.startswith(vio_id + ":")
+            ),
+            None
+        )
+
+        if duplicate_catalog_id and duplicate_catalog_id in catalog_ids:
+            logger.info(
+                f"Skipping duplicate chunk: {title} "
+                f"(covered by {duplicate_catalog_id})"
+            )
+            continue
+
+        filtered_text_chunks.append(chunk)
+
+    all_chunks.extend(filtered_text_chunks)
     return all_chunks
+
+
 
 
 def index_knowledge_base():
@@ -154,7 +188,7 @@ def index_knowledge_base():
     os.makedirs(PROCESSED_DIR, exist_ok=True)
 
     client = chromadb.PersistentClient(path=CHROMA_DB_DIR)
-    
+
     collection_name = "sri_lanka_traffic_laws"
     # Delete existing collection if exists for clean index
     try:
