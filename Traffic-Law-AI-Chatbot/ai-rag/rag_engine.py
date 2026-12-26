@@ -172,7 +172,8 @@ class TrafficLawRAGEngine:
 
      # Detect driving without a valid licence
         no_license_words = [
-            "nathuwa", "nathiwa", "nathi", "without", "no license", "no licence"
+            "without a valid license", "without a valid licence", "no license", "no licence",
+            "license nathuwa", "licence nathuwa", "lisence nathuwa"
         ]
 
         driving_words = ["drive", "driving", "vehicle"]
@@ -286,6 +287,19 @@ class TrafficLawRAGEngine:
             # Direct section match
             if section and section in query_lower:
                 score += 20
+
+            # Strong topic boosts for common, high-risk, and administrative queries.
+            # These prevent generic terms such as "driving" or "without" from
+            # ranking a different traffic offense ahead of the exact topic.
+            strong_topic_terms = {
+                "LAW-008": ("helmet", "protective helmet", "pillion"),
+                "LAW-005": ("drunk", "drink and drive", "alcohol", "breathalyzer", "beela", "bona"),
+                "LAW-012": ("spot fine", "14 days", "post office", "pay fine", "ticket"),
+                "LAW-009": ("mobile phone", "phone while driving", "texting while driving")
+            }
+            boost_terms = strong_topic_terms.get(item.get("id"), ())
+            if any(term in query_lower for term in boost_terms):
+                score += 24
 
             # Match high-value catalog keywords
             for kw in keywords:
