@@ -22,8 +22,16 @@ class WhatsAppClient:
         phone_number_id: Optional[str] = None,
         access_token: Optional[str] = None
     ):
-        self.phone_number_id = phone_number_id or os.getenv("WHATSAPP_PHONE_NUMBER_ID", "")
-        self.access_token = access_token or os.getenv("WHATSAPP_TOKEN", "")
+        self.phone_number_id = (
+            os.getenv("WHATSAPP_PHONE_NUMBER_ID", "")
+            if phone_number_id is None
+            else phone_number_id
+        )
+        self.access_token = (
+            os.getenv("WHATSAPP_TOKEN", "")
+            if access_token is None
+            else access_token
+        )
 
     @property
     def is_configured(self) -> bool:
