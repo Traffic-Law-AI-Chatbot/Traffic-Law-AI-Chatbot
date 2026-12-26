@@ -1,0 +1,13 @@
+{
+  "act": "Motor Traffic Act, No. 14 of 1951",
+  "source_file": "5327.pdf",
+  "total_pdf_pages": 180,
+  "sections": [
+    {
+      "section": "1",
+      "title": "Short Title and Date of Operation",
+      "pdf_pages": [11, 11],
+      "verification_status": "ocr_reviewed"
+    }
+  ]
+}
